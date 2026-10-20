@@ -1,190 +1,227 @@
-# SafeZone-VR
+# SafeZone VR
 
-**Simulador em realidade virtual para treinar, na prática, o que fazer em três emergências: alagamento, tempestade de granizo e incêndio.**
-
-O jogador vive a situação dentro de uma residência unifamiliar, executa as ações de autoproteção e evacuação com as próprias mãos e, no fim de cada fase, recebe um relatório de desempenho com o que acertou, o que errou e por quê. O conteúdo segue as orientações públicas da Defesa Civil e do Corpo de Bombeiros.
-
-## Por que este projeto existe
-
-As cartilhas da Defesa Civil existem e são boas, mas quase ninguém as lê antes da emergência, e menos gente ainda lembra delas na hora do susto. Em vez de _ler_ sobre o que fazer, o SafeZone-VR faz a pessoa **praticar** as decisões corretas em um ambiente seguro.
-
-### Objetivos
-
-| ID    | Objetivo                                                                                                                                              |
-| ----- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
-| OBJ01 | Ensinar, por vivência prática simulada, os procedimentos corretos diante de alagamento, granizo e incêndio.                                           |
-| OBJ02 | Permitir a prática de situações de risco sem exposição física real.                                                                                   |
-| OBJ03 | Dar retorno objetivo sobre os acertos e erros cometidos durante a simulação.                                                                          |
-| OBJ04 | Corrigir concepções equivocadas frequentes: voltar para dentro de imóvel em chamas, atravessar área alagada, abrigar-se sob árvore durante o granizo. |
-
-O jogo ensina pela ação, não pelo susto: sem sangue, sem ferimentos graves, com foco na atitude correta.
+**Jogo educativo em Realidade Virtual que ensina como agir antes, durante e depois de desastres naturais — com base nas orientações oficiais da Defesa Civil.**
 
 ---
 
-## As três fases
+## A ideia do projeto
 
-As três fases reaproveitam o mesmo cenário-base (uma **casa térrea** com quintal, garagem e telhado de telhas cerâmicas, mais a praça do outro lado da rua), variando o evento, os danos e os objetos interativos.
+Todo ano o Brasil registra enchentes, deslizamentos, vendavais e outros desastres naturais que
+poderiam ter consequências muito menores se as pessoas soubessem exatamente o que fazer nos
+primeiros minutos. As orientações da **Defesa Civil** existem, são públicas e são boas — o
+problema é que quase ninguém lê uma cartilha em PDF antes da emergência acontecer, e menos gente
+ainda lembra dela na hora do susto.
 
-### Fase 1 — Alagamento
+O **SafeZone VR** nasce dessa lacuna: em vez de *ler* sobre o que fazer, a pessoa **vive a
+situação** em realidade virtual e **pratica** as decisões corretas em um ambiente seguro. A
+memória de ter feito vale muito mais do que a memória de ter lido.
 
-A casa é atingida por uma enchente e o nível da água sobe progressivamente. O ponto de encontro elevado, na calçada em frente à casa, é o refúgio seguro.
+Cada cenário do jogo é montado a partir das cartilhas oficiais da Defesa Civil (reunidas em
+[`Documentos_Orientações_Defesa_Civil/`](Documentos_Orientações_Defesa_Civil)): alagamentos,
+enxurradas, deslizamentos, chuvas intensas, granizo, vendaval, tornado, baixa umidade do ar,
+onda de calor, rompimento de barragens e doenças infecciosas virais. As missões dentro do jogo
+não são inventadas — elas são a tradução dessas recomendações em ações que o jogador executa
+com as próprias mãos.
 
-- **Evento crítico:** desligar o quadro de disjuntores antes que a água atinja tomadas e equipamentos elétricos.
-- **Evento crítico:** coletar os itens essenciais do kit de emergência (documentos, água potável, lanterna, medicamentos) antes de evacuar.
-- **Erro grave:** tocar em equipamento elétrico energizado estando na água encerra a fase em falha.
-- **Mecânica:** a água reduz a velocidade do jogador proporcionalmente à profundidade.
-- **Sucesso:** alcançar o pavimento superior ou o ponto elevado seguro.
+### Princípios de conscientização
 
-### Fase 2 — Granizo
-
-O jogador começa na praça, sob alerta meteorológico iminente. Deve orientar o vizinho sobre onde estacionar, conduzir um idoso com andador até a UBS da esquina, permanecer abrigado durante a precipitação e, ao final, voltar para casa e vistoriar os danos.
-
-- **Sinais de aproximação:** céu escurecendo, névoa e alerta textual da Defesa Civil.
-- **Precipitação:** granizo de intensidade crescente, com efeito visual e sonoro e acúmulo de pedras de gelo no chão.
-- **Erros graves:** abrigar-se sob árvore, pergolado de ripas, ponto de ônibus metálico ou barraca frágil; subir ao telhado durante a tempestade.
-- **Danos após a chuva:** telhas quebradas no quintal, forro cedendo com goteira no quarto.
-- **Sucesso:** permanecer abrigado, vistoriar os danos e comunicar a ocorrência à Defesa Civil.
-
-### Fase 3 — Incêndio
-
-Um princípio de incêndio começa na cozinha, com propagação de fogo e fumaça ao longo do tempo. A porta principal é a rota de fuga e o portão da frente é o ponto de encontro.
-
-- **Fumaça:** reduz a visibilidade de cima para baixo; é preciso se deslocar agachado, ou a integridade do jogador cai.
-- **Evento crítico:** alertar os moradores e ligar para o 193 pelo telefone do cenário, depois de sair do imóvel.
-- **Combate ao fogo:** só é possível enquanto for princípio de incêndio; insistir em foco já propagado é erro grave.
-- **Erro grave:** voltar ao interior da casa depois de sair, seja para buscar pertences, documentos ou animais.
-- **Sucesso:** alcançar o ponto de encontro externo.
+- **Ensinar pela ação, não pelo susto.** O objetivo é empoderar quem joga, não traumatizar.
+  Nada de sangue, ferimentos graves ou pânico: classificação livre, foco na atitude correta.
+- **Fidelidade às fontes oficiais.** Toda orientação apresentada vem de material da Defesa Civil.
+- **Aprendizado que fica.** Ao final de cada fase o jogador recebe um relatório com o tempo de
+  reação, os acertos, os erros e *cards* educativos que reforçam o conteúdo.
+- **Conforto em primeiro lugar.** Locomoção por teleporte, interface diegética e 72+ FPS para
+  evitar enjoo — quem passa mal não aprende.
 
 ---
 
-## Avaliação e relatório
+## Como o jogo funciona
 
-Cada ação relevante é registrada com instante e classificação (acerto, erro leve ou erro grave).
+1. O jogador escolhe um **cenário de desastre** (o primeiro implementado é *Alagamento em casa*).
+2. A cena o coloca no ambiente já em situação de risco, com **missões sequenciais** exibidas em
+   uma interface no pulso, como um relógio inteligente.
+3. Cada missão é validada por uma **ação real dentro do mundo virtual** — pegar o kit de
+   emergência, desligar a chave geral de energia, fechar o registro de água, proteger objetos de
+   valor, evacuar pela rota segura.
+4. Ao concluir, um **relatório final** mostra o desempenho e apresenta os cards educativos com as
+   orientações da Defesa Civil por trás de cada passo.
 
-| Regra | Descrição                                                                                                                 |
-| ----- | ------------------------------------------------------------------------------------------------------------------------- |
-| RN01  | Cada fase começa com **100 pontos**.                                                                                      |
-| RN02  | Erro leve: **-5** pontos.                                                                                                 |
-| RN03  | Erro grave (ação que, na realidade, implicaria risco de morte): **-25** pontos.                                           |
-| RN04  | Concluir acima do tempo-limite do cenário: **-10** pontos (o tempo não encerra a fase).                                   |
-| RN05  | **90-100** Excelente · **70-89** Adequado · **50-69** Requer revisão · **abaixo de 50** Insuficiente (recomenda repetir). |
-| RN06  | Após **30 s** de inatividade, dica contextual; após **60 s**, orientação explícita da próxima ação.                       |
-| RN07  | A fase termina em falha se a integridade chegar a zero ou se ocorrer erro grave fatal.                                    |
-| RN08  | Erros graves continuam no relatório mesmo que o jogador corrija depois.                                                   |
+### Cenário implementado: Alagamento em casa
 
-O relatório final mostra resultado, pontuação, tempo, lista de acertos e erros, a explicação do procedimento correto para cada erro e os _cards_ educativos da Defesa Civil. A **melhor pontuação e o melhor tempo** de cada fase ficam salvos no dispositivo.
+| # | Missão | Orientação da Defesa Civil |
+|---|--------|-----------------------------|
+| 1 | Proteger documentos e objetos de valor (sofá → alto do armário) | Guardar documentos e valores em local alto e protegido |
+| 2 | Desligar o quadro geral de energia (quarto) | Evitar choque elétrico e curto-circuito |
+| 3 | Fechar o registro de entrada de água (garagem) | Impedir contaminação da rede interna |
+| 4 | Montar o kit de emergência (água, remédios, lanterna → mochila na entrada) | Kit pronto para sair rápido; nunca usar velas |
+| 5 | Evacuar pela rota sinalizada até o ponto de encontro | Procurar local alto; nunca atravessar ruas alagadas |
 
----
+Decisão insegura registrada (sem punição, só aprendizado): tentar sair de carro.
+Enquanto a fase corre, a água sobe lentamente (no máximo até a canela) para dar urgência sem pavor.
 
-## Conforto e acessibilidade
+Cards educativos da fase: *nunca atravesse ruas alagadas*, *mantenha a calma*,
+*desconfie de mensagens não oficiais*, *telefones úteis*, *depois que a água baixar*, *cuide de quem precisa*.
 
-Quem passa mal não aprende, então o conforto é requisito, não enfeite.
+Ao final: relatório com estrelas (tempo + erros), pontuação, melhor resultado salvo e os cards.
+Interface diegética: relógio no pulso esquerdo (missão, tempo, nível da água, bússola para o objetivo)
+e painel de conforto (teleporte/contínuo, giro, vinheta, modo sentado, recentrar).
 
-- **Locomoção:** teleporte (padrão) ou contínua.
-- **Rotação:** por incrementos (padrão) ou suave.
-- **Vinheta de conforto:** ativa por padrão.
-- **Mão dominante:** espelha as funções dos controles.
-- **Volumes:** efeitos, narração e trilha ambiente ajustáveis separadamente.
-- **Sem agachar de verdade:** toda ação pode ser feita por comando do controle.
-- **Câmera nunca é movida sem comando do jogador**, sem aceleração nem rotação forçada.
-- **Aviso de segurança** antes da primeira sessão (desconforto, área livre, interromper em caso de mal-estar).
-- **Sair a qualquer momento** pelo painel de opções no relógio de pulso, voltando ao hub.
-- Tudo em **português brasileiro** e **100% offline**.
+### Cenário implementado: Incêndio em casa
 
----
+Fonte: orientações dos Corpos de Bombeiros Militares (SC, AL, CE e Vitória/ES). A casa é a mesma do
+Alagamento (prefab `Casa_SafeZone`). Dois momentos: um princípio de incêndio controlável (panela) e um
+incêndio que sai do controle (benjamim atrás da TV).
 
-## O que está (e o que não está) no escopo
+| # | Missão | Orientação oficial |
+|---|--------|--------------------|
+| 1 | Fechar o botão do fogão e o registro do botijão | Cortar o gás que alimenta o fogo |
+| 2 | Abafar a panela com a tampa (nunca água) | Sem ar o fogo apaga; água em óleo espalha as chamas |
+| 3 | Abrir a janela da cozinha e deixar esfriar | Ventilar a fumaça tóxica; tampa cedo reacende |
+| 4 | Desligar o quadro de energia (faíscas na TV) | Nunca água em aparelho energizado |
+| 5 | Sair abaixado pela porta da frente | Fumaça fica no alto; não combater sozinho |
+| 6 | Fechar a porta sem trancar | Segura fogo e fumaça sem atrapalhar o socorro |
+| 7 | Ligar 193 do lado de fora | Socorro sem ficar perto do fogo |
+| 8 | Impedir o vizinho de entrar | Nenhum objeto vale o risco |
 
-**Nesta versão:** três fases independentes, interação em VR, hub 3D de seleção de fase, avaliação com feedback educativo e registro local da melhor tentativa.
+Decisões inseguras: jogar água no óleo/na TV, tirar a tampa cedo, salvar notebook/TV, abafar o fogo grande,
+ficar em pé na fumaça, trancar a porta, voltar para dentro. Modo sentado: fumaça mais alta, sem penalidade.
 
-**Fora do escopo:** modo multiusuário, backend ou ranking online, versão sem VR (_flat screen_), fases extras, integração com LMS/SCORM, tutorial guiado (substituído por briefing por fase e dicas por inatividade) e histórico de tentativas.
+### Cenário implementado: Granizo
 
-**Evolução futura:** deslizamento de terra, descargas atmosféricas e acidente químico; modo cooperativo; painel web para instrutores; gravação da trajetória; variação procedural do cenário; rastreamento de mãos.
+Fonte: *Como agir? Granizo* (MDR/CENAD). Começa na praça do bairro e termina na casa do jogador.
+
+| # | Missão | Orientação da Defesa Civil |
+|---|--------|-----------------------------|
+| 1 | Indicar ao motorista a vaga segura (longe de placa e torre) | Não estacionar perto de torres e placas |
+| 2 | Ajudar o Seu Joaquim (andador) | Auxiliar idosos e pessoas com dificuldade |
+| 3 | Levá-lo à UBS de alvenaria | Abrigo resistente, sem risco de destelhamento |
+| 4 | Esperar o granizo passar dentro da UBS | Permanecer em local seguro |
+| 5 | Voltar pela calçada com corrimão | Piso escorregadio depois do granizo |
+| 6 | Conferir o forro do quarto | Telhas quebradas enfraquecem o telhado |
+| 7 | Sair do quarto imediatamente | Risco de desabamento: sair na hora |
+| 8 | Ligar 199 ou 193 | Comunicar às autoridades |
+
+Decisões inseguras: abrigar-se sob a árvore, no ponto de ônibus metálico ou na barraca; sair durante o
+granizo; usar a rampa gelada; subir na escada do telhado; voltar ao quarto.
 
 ---
 
 ## Tecnologia
 
-| Item               | Escolha                                                                   |
-| ------------------ | ------------------------------------------------------------------------- |
-| Motor              | Unity **6000.5.10f1** com Universal Render Pipeline                       |
-| XR                 | XR Interaction Toolkit 3.5.1 sobre OpenXR 1.17.1 (Meta OpenXR)            |
-| Plataforma-alvo    | **Meta Quest 3 / 3S**, execução autônoma. PC VR **não** está configurado. |
-| Compilação         | IL2CPP, ARM64, Vulkan, espaço de cor linear                               |
-| Meta de desempenho | 72 fps                                                                    |
-| Persistência       | `PlayerPrefs` no dispositivo                                              |
-| Distribuição       | APK instalado por _sideload_ (`adb install`)                              |
-| Controles          | Dois controles 6DoF, sem teclado ou mouse                                 |
-
-O conteúdo de cada fase (cenário, passos, textos, cards e metas de tempo) fica em `ScriptableObject`s, então criar uma fase nova é escrever conteúdo, não reescrever sistemas.
-
-> **Validação pendente:** as metas de desempenho e conforto (RNF01, RNF02, RNF04, RNF07, RNF08 e RNF09) ainda não foram medidas no Quest 3. Até agora a validação foi feita apenas no editor.
+| Item | Escolha |
+|------|---------|
+| Engine | Unity **6000.5.10f1** (URP) |
+| Linguagem | C# |
+| Plataforma-alvo | **Meta Quest 3 / Quest 3S** (Android standalone) |
+| XR | XR Interaction Toolkit 3.5.1, OpenXR, Meta OpenXR, XR Hands |
+| Meta de performance | 72+ FPS estáveis |
 
 ---
 
 ## Estrutura do repositório
 
 ```
-game-vr-defesa-civil/
-├── ERS-SafeZone-VR.md                     # Especificação de requisitos (fonte de verdade)
-├── Documentos_Cenarios/                   # Roteiros e referência técnica das fases
-├── Documentos_Orientações_Defesa_Civil/   # Cartilhas oficiais que embasam o conteúdo
+SafeZone-VR/
+├── Documentos_Orientações_Defesa_Civil/   # Cartilhas oficiais que embasam os cenários
+├── SafeZone_VR_Requisitos_e_Skills.md     # Requisitos funcionais e não funcionais
 └── UnityProject/
     ├── Assets/
-    │   ├── Casa/ Praca/ Itens/ NPC/       # Modelos 3D
-    │   ├── Scenes/                        # MainMenu + Fases/ (Alagamento_EmCasa, Granizo_Praca, Incendio_EmCasa)
+    │   ├── Casa/                          # Modelo DC_Casa.fbx (casa das três fases) + importador
+    │   ├── Praca/                         # Modelo DC_Praca.fbx (praça do Granizo) + importador
+    │   ├── Scenes/Fases/                  # Alagamento_EmCasa, Incendio_EmCasa, Granizo_Praca
     │   └── SafeZoneVR/
     │       ├── Data/                      # ScriptableObjects: cenários, missões, cards
     │       ├── Editor/                    # Geradores de cena, configuração do Quest e build do APK
-    │       └── Runtime/                   # Core, Interactables, UI e Validators
+    │       ├── Materials/
+    │       ├── Models/                    # DC_Hub.fbx (hub do menu principal)
+    │       └── Runtime/
+    │           ├── Core/                  # ScenarioManager, identificação de objetos
+    │           ├── UI/                    # Interface de pulso e relatório final
+    │           └── Validators/            # Conclusão de missão por grab, socket, zona, válvula
     ├── Packages/
     └── ProjectSettings/
 ```
+
+O conteúdo é orientado a dados: cenários, passos e cards são **ScriptableObjects**
+(`ScenarioSO`, `MissionStepSO`, `EducationCardSO`), então criar uma nova fase é escrever
+conteúdo — não reescrever sistemas.
 
 ---
 
 ## Como abrir o projeto
 
-1. Instale o **Unity 6000.5.10f1** pelo Unity Hub, com o módulo **Android Build Support** (SDK, NDK e OpenJDK).
-2. Abra a pasta `UnityProject/` pelo Unity Hub. A primeira abertura demora, porque a pasta `Library/` é gerada localmente e não vai para o Git.
-3. Abra `Assets/Scenes/MainMenu.unity` ou uma fase em `Assets/Scenes/Fases/`. Sem headset, o **XR Interaction Simulator** é criado automaticamente ao dar Play.
-4. Para regenerar dados, fases e menu: **SafeZone VR > Build > 0. Montar tudo** (detalhes em [CONFIGURATION_GUIDE.md](UnityProject/Assets/SafeZoneVR/CONFIGURATION_GUIDE.md)).
+1. Instale o **Unity 6000.5.10f1** pelo Unity Hub, com o módulo **Android Build Support**
+   (incluindo SDK, NDK e OpenJDK).
+2. Clone este repositório e abra a pasta `UnityProject/` pelo Unity Hub.
+3. Aguarde a importação dos pacotes (a primeira abertura demora — a pasta `Library/` é gerada
+   localmente e não faz parte do repositório).
+4. Abra a cena `Assets/Scenes/MainMenu.unity` (menu) ou uma fase em `Assets/Scenes/Fases/`
+   (`Alagamento_EmCasa`, `Incendio_EmCasa`, `Granizo_Praca`). Sem headset, o **XR Interaction Simulator**
+   é criado automaticamente no Play.
+5. Para regenerar dados, fase, menu e configurações: menu **SafeZone VR > Build > 0. Montar tudo**
+   (detalhes em `Assets/SafeZoneVR/CONFIGURATION_GUIDE.md`).
+6. Para rodar no headset, veja **Como gerar o APK** abaixo.
 
 ---
 
-## Como gerar e instalar o APK (Meta Quest)
+## Como gerar o APK (Meta Quest)
 
-1. **SafeZone VR > Build > 4. Configurações do projeto (Quest 3)** aplica as configurações exigidas pelo APK (também roda automaticamente antes de cada build).
-2. **SafeZone VR > Build > 5. Gerar APK (release)**. O arquivo sai em `UnityProject/Builds/SafeZoneVR-<versão>-release.apk` (a pasta `Builds/` não vai para o Git). Para investigar desempenho, use o **5b** com o Profiler.
-3. Com o Quest em modo desenvolvedor:
+1. Menu **SafeZone VR > Build > 4. Configurações do projeto (Quest 3)** — aplica tudo que o APK
+   precisa (é chamado automaticamente antes de cada build, então serve só para conferir).
+2. Menu **SafeZone VR > Build > 5. Gerar APK (release)**. O arquivo sai em
+   `UnityProject/Builds/SafeZoneVR-<versão>-release.apk` (a pasta `Builds/` não vai para o Git).
+   Para investigar performance, use o **5b** e conecte o Profiler.
+3. Instale no headset com o Quest em modo desenvolvedor:
 
 ```bash
 adb install -r Builds/SafeZoneVR-1.0-release.apk
 ```
 
-Build por linha de comando (com o Unity fechado):
+Build automatizado (CI ou terminal, com o Unity fechado):
 
 ```bash
 Unity.exe -quit -batchmode -projectPath UnityProject -executeMethod SafeZoneVR.Editor.SafeZoneApkBuilder.BuildFromCommandLine
 ```
 
-O menu **4b. Conferir configurações do APK** imprime no Console o que está valendo.
+**Conferir o que está valendo:** menu **SafeZone VR > Build > 4b. Conferir configurações do APK**
+imprime o relatório no Console.
 
-O APK é assinado com o keystore de debug, suficiente para _sideload_. Para publicar na Meta Store é preciso criar um keystore próprio em `Edit > Project Settings > Player > Publishing Settings` e guardar a senha fora do repositório.
+O que a configuração aplica, e por quê:
+
+| Ajuste | Motivo |
+|---|---|
+| Entrada do Android = **GameActivity** | Regra de validação do `MetaQuestFeature` (pacote OpenXR) para Unity 6 |
+| IL2CPP + **ARM64** | Única arquitetura aceita pelo Quest |
+| **Vulkan** (sem OpenGLES) | API recomendada pela Meta no Quest 3 |
+| **Single Pass Instanced** + projeção simétrica + *optimize buffer discards* | Uma passada de render para os dois olhos e menos banda de memória |
+| **Foveated rendering** (SRP Foveation) | Menos GPU nas bordas da imagem, onde o olho não repara |
+| Texturas **ASTC** | Formato nativo do Quest; ETC2 gasta mais memória |
+| *Blit type* = **Never** | Quem apresenta a imagem é o compositor do headset; o blit extra é desperdício |
+| URP: MSAA 4x, sem HDR, sem depth/opaque texture, 1 cascata de sombra | Antialiasing barato e menos banda, que é o gargalo do Quest |
+| Renderizador **Forward+**, luzes adicionais *per pixel* | A casa tem mais de 20 luzes em tempo real; no Forward comum elas não acenderiam |
+| Espaço de cor **Linear**, sem splash da Unity | Exigência do URP em VR e entrada direta no menu |
+| *Bake collision meshes*, *incremental GC*, *strip engine code* | Carregamento mais rápido e menos picos de quadro |
+
+**Assinatura:** o build usa o keystore de debug, que serve para sideload (`adb`, SideQuest).
+Para publicar na Meta Store é preciso criar um keystore próprio em
+`Edit > Project Settings > Player > Publishing Settings` e guardar a senha fora do repositório.
 
 ---
 
-## Documentação do projeto
+## Próximos passos
 
-| Documento                                                                   | Conteúdo                                                                |
-| --------------------------------------------------------------------------- | ----------------------------------------------------------------------- |
-| [Especificacao-Requisitos.md](ERS-SafeZone-VR.md)                           | Requisitos funcionais, não funcionais, regras de negócio e casos de uso |
-| [Documentos_Orientações_Defesa_Civil/](Documentos_Orientações_Defesa_Civil) | Documentações da Defesa Civil sobre como agir em cada cenário           |
+- Arte definitiva para as fases Incêndio e Granizo (NPCs, chamas, UBS, praça); os primitivos são placeholders.
+- Revisão dos textos do Incêndio por um oficial do Corpo de Bombeiros e PDFs das fontes em `Documentos_Orientações_Defesa_Civil/`.
+- Sistema de pontuação comparativa entre tentativas.
+- Narração em áudio das orientações, para acessibilidade.
+- Modo de exibição para escolas e ações da Defesa Civil.
 
 ---
 
-## Fontes e aviso
+## Créditos e fontes
 
-As orientações do jogo vêm de material público da **Defesa Civil**, do **Ministério do Desenvolvimento Regional**, do **Corpo de Bombeiros Militar** e do sistema de alertas do **INMET** e da Defesa Civil de Santa Catarina. Este é um projeto educativo, sem fins lucrativos, e **não substitui as instruções das autoridades durante uma emergência real**.
+As orientações reproduzidas no jogo são de material público da **Defesa Civil**, do
+**Ministério do Desenvolvimento Regional** e dos **Corpos de Bombeiros Militares** (incêndio residencial). Este é um projeto educativo, sem fins lucrativos, e
+não substitui as instruções das autoridades locais durante uma emergência real.
 
 **Em caso de emergência: Defesa Civil 199 · Bombeiros 193 · SAMU 192**
