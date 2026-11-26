@@ -89,11 +89,18 @@ namespace SafeZoneVR
         {
             if (args.interactorObject != m_Dragger) return;
             m_Dragger = null;
-            if (Mathf.Abs(m_Angle) <= m_ClosedThreshold)
+            // Solta quase encostada (abaixo do limite de abertura): encaixa fechada.
+            // Antes, soltar entre 8° e 20° deixava uma fresta que o jogo contava como aberta.
+            if (Mathf.Abs(m_Angle) < m_OpenThreshold)
+            {
                 m_Target = 0f;
+                SetState(false);
+            }
             else
+            {
                 m_Target = m_Angle;
-            UpdateStateFromAngle();
+                UpdateStateFromAngle();
+            }
         }
 
         bool IsNear(IXRSelectInteractor interactor)
